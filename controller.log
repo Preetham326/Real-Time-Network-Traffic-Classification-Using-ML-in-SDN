@@ -1,0 +1,26 @@
+loading app ad.py
+loading app ryu.controller.ofp_handler
+creating context wsgi
+instantiating app ad.py of AdvancedClassifier
+ML model for DDoS detection loaded successfully.
+instantiating app ryu.controller.ofp_handler of OFPHandler
+(2147) wsgi starting up on http://0.0.0.0:8080
+(2147) accepted ('10.0.2.2', 59937)
+10.0.2.2 - - [16/Oct/2025 09:57:04] "GET /summary HTTP/1.1" 200 224 0.000502
+10.0.2.2 - - [16/Oct/2025 09:57:06] "GET /summary HTTP/1.1" 200 224 0.000470
+10.0.2.2 - - [16/Oct/2025 09:57:08] "GET /summary HTTP/1.1" 200 224 0.000466
+10.0.2.2 - - [16/Oct/2025 09:57:10] "GET /summary HTTP/1.1" 200 224 0.002827
+10.0.2.2 - - [16/Oct/2025 09:57:12] "GET /summary HTTP/1.1" 200 224 0.000400
+10.0.2.2 - - [16/Oct/2025 09:57:14] "GET /summary HTTP/1.1" 200 224 0.000601
+10.0.2.2 - - [16/Oct/2025 09:57:16] "GET /summary HTTP/1.1" 200 224 0.000560
+10.0.2.2 - - [16/Oct/2025 09:57:18] "GET /summary HTTP/1.1" 200 224 0.000511
+10.0.2.2 - - [16/Oct/2025 09:57:20] "GET /summary HTTP/1.1" 200 224 0.000484
+10.0.2.2 - - [16/Oct/2025 09:57:22] "GET /summary HTTP/1.1" 200 224 0.000482
+10.0.2.2 - - [16/Oct/2025 09:57:24] "GET /summary HTTP/1.1" 200 224 0.000467
+10.0.2.2 - - [16/Oct/2025 09:57:26] "GET /summary HTTP/1.1" 200 258 0.000511
+10.0.2.2 - - [16/Oct/2025 09:57:28] "GET /summary HTTP/1.1" 200 293 0.000451
+10.0.2.2 - - [16/Oct/2025 09:57:30] "GET /summary HTTP/1.1" 200 328 0.000534
+10.0.2.2 - - [16/Oct/2025 09:57:32] "GET /summary HTTP/1.1" 200 363 0.000505
+10.0.2.2 - - [16/Oct/2025 09:57:34] "GET /summary HTTP/1.1" 200 398 0.000401
+10.0.2.2 - - [16/Oct/2025 09:57:36] "GET /summary HTTP/1.1" 200 433 0.000758
+10.0.2.2 - - [16/Oct/2025 09:57:38] "GET /summary HTTP/1.1" 200 468 0.000440

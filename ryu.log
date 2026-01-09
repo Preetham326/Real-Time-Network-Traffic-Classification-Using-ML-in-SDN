@@ -1,0 +1,39 @@
+loading app ad.py
+loading app ryu.controller.ofp_handler
+creating context wsgi
+instantiating app ad.py of AdvancedClassifier
+ML model for DDoS detection loaded successfully.
+instantiating app ryu.controller.ofp_handler of OFPHandler
+(2701) wsgi starting up on http://0.0.0.0:8080
+(2701) accepted ('10.0.2.2', 62947)
+10.0.2.2 - - [25/Oct/2025 04:34:49] "GET /summary HTTP/1.1" 200 224 0.003068
+10.0.2.2 - - [25/Oct/2025 04:34:51] "GET /summary HTTP/1.1" 200 224 0.000811
+10.0.2.2 - - [25/Oct/2025 04:34:53] "GET /summary HTTP/1.1" 200 224 0.000699
+10.0.2.2 - - [25/Oct/2025 04:34:55] "GET /summary HTTP/1.1" 200 224 0.002738
+10.0.2.2 - - [25/Oct/2025 04:34:57] "GET /summary HTTP/1.1" 200 224 0.000579
+10.0.2.2 - - [25/Oct/2025 04:34:59] "GET /summary HTTP/1.1" 200 224 0.000765
+10.0.2.2 - - [25/Oct/2025 04:35:01] "GET /summary HTTP/1.1" 200 224 0.000634
+10.0.2.2 - - [25/Oct/2025 04:35:03] "GET /summary HTTP/1.1" 200 224 0.007071
+10.0.2.2 - - [25/Oct/2025 04:35:05] "GET /summary HTTP/1.1" 200 224 0.001937
+10.0.2.2 - - [25/Oct/2025 04:35:07] "GET /summary HTTP/1.1" 200 224 0.000602
+/home/mininet/.local/lib/python3.8/site-packages/sklearn/base.py:465: UserWarning: X does not have valid feature names, but DecisionTreeClassifier was fitted with feature names
+  warnings.warn(
+10.0.2.2 - - [25/Oct/2025 04:35:09] "GET /summary HTTP/1.1" 200 258 0.001102
+/home/mininet/.local/lib/python3.8/site-packages/sklearn/base.py:465: UserWarning: X does not have valid feature names, but DecisionTreeClassifier was fitted with feature names
+  warnings.warn(
+10.0.2.2 - - [25/Oct/2025 04:35:11] "GET /summary HTTP/1.1" 200 293 0.000644
+/home/mininet/.local/lib/python3.8/site-packages/sklearn/base.py:465: UserWarning: X does not have valid feature names, but DecisionTreeClassifier was fitted with feature names
+  warnings.warn(
+10.0.2.2 - - [25/Oct/2025 04:35:13] "GET /summary HTTP/1.1" 200 328 0.000804
+/home/mininet/.local/lib/python3.8/site-packages/sklearn/base.py:465: UserWarning: X does not have valid feature names, but DecisionTreeClassifier was fitted with feature names
+  warnings.warn(
+10.0.2.2 - - [25/Oct/2025 04:35:15] "GET /summary HTTP/1.1" 200 363 0.000856
+/home/mininet/.local/lib/python3.8/site-packages/sklearn/base.py:465: UserWarning: X does not have valid feature names, but DecisionTreeClassifier was fitted with feature names
+  warnings.warn(
+10.0.2.2 - - [25/Oct/2025 04:35:17] "GET /summary HTTP/1.1" 200 398 0.001249
+/home/mininet/.local/lib/python3.8/site-packages/sklearn/base.py:465: UserWarning: X does not have valid feature names, but DecisionTreeClassifier was fitted with feature names
+  warnings.warn(
+10.0.2.2 - - [25/Oct/2025 04:35:19] "GET /summary HTTP/1.1" 200 433 0.003350
+/home/mininet/.local/lib/python3.8/site-packages/sklearn/base.py:465: UserWarning: X does not have valid feature names, but DecisionTreeClassifier was fitted with feature names
+  warnings.warn(
+10.0.2.2 - - [25/Oct/2025 04:35:21] "GET /summary HTTP/1.1" 200 468 0.001527
