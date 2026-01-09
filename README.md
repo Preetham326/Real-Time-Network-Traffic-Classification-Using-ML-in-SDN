@@ -1,0 +1,2 @@
+# Real-Time-Network-Traffic-Classification-Using-ML-in-SDN
+This project presents an intelligent network traffic classification framework that combines the centralized control capabilities of SDN with the predictive power of Machine Learning. The primary objective of the work is to automatically analyze flowlevel statistical information and classify network traffic into malicious categories in real time. 
